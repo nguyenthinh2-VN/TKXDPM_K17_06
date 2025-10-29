@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Created-By: IntelliJ IDEA
+Built-By: THINH
+Build-Jdk: Oracle OpenJDK 24.0.2
+Implementation-Title: tkxdpm-k17-06 Spring Boot API
+Implementation-Version: 0.0.1-SNAPSHOT
+Implementation-Vendor-Id: com.cgm
+Main-Class: ${start-class}
+
